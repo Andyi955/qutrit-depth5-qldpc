@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or discovery in your research, please cite it as below."
+title: "qutrit-depth5-qldpc: Zero-Idle Depth-5 Negative-Twist Qutrit (F_3) LP-2x2 and Antisymmetric Non-CSS Symplectic qLDPC Codes"
+authors:
+  - family-names: "Ivory"
+    given-names: "Andrew"
+    email: "47563948+Andyi955@users.noreply.github.com"
+version: 0.1.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/Andyi955/qutrit-depth5-qldpc"
+keywords:
+  - quantum-error-correction
+  - qldpc
+  - qutrit
+  - qudit
+  - ternary
+  - lifted-product
+  - non-css
+  - bp-osd
+  - rust

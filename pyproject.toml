@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutrit-depth5-qldpc"
+version = "0.1.0"
+description = "Zero-Idle Depth-5 Negative-Twist Qutrit (F_3) Lifted-Product & Antisymmetric Non-CSS Symplectic qLDPC Codes"
+requires-python = ">=3.10"
+authors = [
+    { name = "Andrew Ivory", email = "47563948+Andyi955@users.noreply.github.com" },
+]
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "python-sat>=1.8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
